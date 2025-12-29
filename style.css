@@ -1,0 +1,352 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff0000, #ffffff);
+  font-family: sans-serif;
+}
+
+/* لایه تیره روی عکس */
+.overlay {
+  min-height: 100vh;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* متن وسط صفحه */
+header {
+  color: white;
+}
+
+header h1 {
+  font-size: 60px;
+  letter-spacing: 4px;
+}
+
+header p {
+  font-size: 20px;
+  margin-top: 10px;
+}
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.menu li a:hover {
+  color: #00ffff;
+}
+/* ===== BUTTON ===== */
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 40px;
+  border: 2px solid white;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  min-height: 100vh;
+  background: #111;
+  color: white;
+  padding: 120px 40px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  min-height: 100vh;
+  background: #111;
+  color: white;
+  padding: 120px 40px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+/* ===== ABOUT ===== */
+.about {
+  min-height: 100vh;
+  background: #0d0d0d;
+  color: white;
+  padding: 120px 40px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 40px;
+  margin-bottom: 60px;
+}
+
+/* کارت‌ها */
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  width: 280px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: rgba(255,255,255,0.1);
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+/* ===== CONTACT FORM ===== */
+.contact-form {
+  max-width: 500px;
+  margin: 40px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  border-radius: 6px;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.contact-form button {
+  padding: 14px;
+  border: none;
+  background: white;
+  color: black;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 6px;
+}
+
+.contact-form button:hover {
+  background: #00ffff;
+}
+/* ===== PORTFOLIO ===== */
+.portfolio {
+  min-height: 100vh;
+  background: #111;
+  color: white;
+  padding: 120px 40px;
+  text-align: center;
+}
+
+.portfolio h2 {
+  font-size: 40px;
+  margin-bottom: 60px;
+}
+
+/* کارت‌های نمونه‌کار */
+.portfolio-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.portfolio-card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  width: 280px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255,255,255,0.1);
+}
+
+.portfolio-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.portfolio-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.portfolio-card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+/* ===== BOOKING FORM ===== */
+.booking {
+  min-height: 100vh;
+  background: #ffeded; /* پس‌زمینه روشن برای فرم رزرو */
+  color: black;
+  padding: 120px 40px;
+  text-align: center;
+}
+
+.booking h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.booking-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.booking-form input,
+.booking-form textarea {
+  padding: 14px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 15px;
+  border-radius: 6px;
+}
+
+.booking-form textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.booking-form button {
+  padding: 14px;
+  border: none;
+  background: #ff0000;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.booking-form button:hover {
+  background: #cc0000;
+}
+.my-image {
+  width: 100%;        /* عکس کل عرض والدش رو بگیره */
+  max-width: 400px;   /* حداکثر عرض */
+  border-radius: 10px; /* گوشه‌های گرد */
+  display: block;
+  margin: 20px auto;  /* وسط چین */
+}
+.contact {
+  min-height: 60vh;
+  background: transparent; /* یا #fff با شفافیت کم */
+  color: black;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.contact-info p {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+.contact-info a {
+  color: #ff0000; /* رنگ لینک */
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
